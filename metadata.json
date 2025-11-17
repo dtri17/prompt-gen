@@ -1,0 +1,5 @@
+{
+  "name": "Video Script Co-pilot (v1.0.0)",
+  "description": "An AI-powered application that guides users through a collaborative workflow to generate detailed 8-second video scripts from product images and descriptions. It functions as a hybrid AI workflow and chatbot, confirming each step with the user.",
+  "requestFramePermissions": []
+}
